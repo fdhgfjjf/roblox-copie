@@ -1,6 +1,4 @@
-plugins { id 'com.android.application' }
-android {
-    namespace 'ru.kubograd'
-    compileSdk 34
-    defaultConfig { applicationId 'ru.kubograd'; minSdk 24; targetSdk 34; versionCode 1; versionName '1.0' }
-}
+pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }
+dependencyResolutionManagement { repositories { google(); mavenCentral() } }
+rootProject.name = "Kubograd"
+include ':app'
